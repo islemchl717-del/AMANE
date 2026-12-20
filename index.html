@@ -3,173 +3,244 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#081735">
-<meta name="description" content="مكتبة الأمان للطباعة والخدمات - سوق أهراس">
-<title>مكتبة الأمان | للطباعة والخدمات</title>
+<meta name="theme-color" content="#061838">
+<meta name="description" content="مكتبة الأمان للطباعة والخدمات - وسط المدينة بالقرب من مسجد الأمان، سوق أهراس">
+<title>مكتبة الأمان | كل ما تحتاجه للدراسة والعمل في مكان واحد</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 <style>
 :root{
-  --n:#081735;
-  --n2:#122b56;
-  --g:#e6b52e;
-  --gold:#f5d36d;
-  --bg:#f6f7fa;
-  --ink:#17233a;
-  --muted:#6b7588;
-  --line:#e5e9f0;
-  --white:#fff;
+  --navy:#061838;
+  --navy-2:#0d2652;
+  --navy-3:#15366e;
+  --gold:#f5b800;
+  --gold-bright:#ffd84d;
+  --gold-dark:#c98a00;
+  --gold-grad:linear-gradient(135deg,#ffe066 0%,#f5b800 55%,#d49000 100%);
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --ink:#13223b;
+  --muted:#5f6f8a;
+  --line:#e2e8f2;
   --green:#16a34a;
-  --red:#a52c38;
-  --shadow:0 10px 30px rgba(6,17,40,.06);
+  --red:#b91c1c;
+  --shadow:0 12px 32px rgba(6,24,56,.07);
+  --shadow-lg:0 20px 50px rgba(6,24,56,.28);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:'Cairo',Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
 a{text-decoration:none;color:inherit}
 button,input,select,textarea{font:inherit}
-.wrap{width:min(1160px,92%);margin:auto}
+.wrap{width:min(1180px,92%);margin:auto}
 
 /* Top bar */
-.top{background:#061128;color:#dce4f4;font-size:13px;padding:7px 0}
-.top .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.top{background:#041026;color:#e4ebf7;font-size:13px;padding:8px 0;border-bottom:1px solid rgba(245,184,0,.22)}
+.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.top span b{color:var(--gold-bright)}
 
 /* Header */
-header{position:sticky;top:0;z-index:20;background:#081735f7;backdrop-filter:blur(8px);box-shadow:0 5px 25px #06112822}
-.nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:11px;color:white;font-weight:800}
-.brand img{width:52px;height:52px;border-radius:50%;object-fit:cover;border:2px solid var(--g);background:#fff}
-.brand small{display:block;color:var(--gold);font-size:11px;font-weight:600}
-.links{display:flex;gap:20px;color:white;font-size:14px;font-weight:600}
-.links a:hover{color:var(--gold)}
+header{position:sticky;top:0;z-index:25;background:rgba(6,24,56,.96);backdrop-filter:blur(10px);box-shadow:0 6px 26px rgba(4,16,38,.35);border-bottom:2px solid var(--gold)}
+.nav{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;font-weight:900}
+.brand img{width:54px;height:54px;border-radius:50%;object-fit:cover;border:2.5px solid var(--gold-bright);background:#fff;box-shadow:0 0 0 3px rgba(245,184,0,.2)}
+.brandText{line-height:1.2}
+.brandText span{display:block;font-size:20px;background:var(--gold-grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.brandText small{display:block;color:#e2e9f5;font-size:11.5px;font-weight:600;margin-top:2px}
+.links{display:flex;gap:22px;color:#f1f5fc;font-size:14.5px;font-weight:700}
+.links a{position:relative;padding:4px 0;transition:.2s}
+.links a:hover{color:var(--gold-bright)}
 .navActions{display:flex;align-items:center;gap:8px}
 
 /* Buttons */
-.btn{border:0;border-radius:11px;padding:10px 17px;background:var(--g);color:#1b202a;font-weight:700;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:7px;transition:.2s}
+.btn{border:0;border-radius:12px;padding:10px 18px;background:var(--gold-grad);color:#0b1730;font-weight:800;cursor:pointer;display:inline-flex;justify-content:center;align-items:center;gap:7px;transition:.2s;box-shadow:0 6px 18px rgba(245,184,0,.24)}
 .btn:hover{filter:brightness(1.06);transform:translateY(-1px)}
 .btn:disabled{opacity:.6;cursor:not-allowed;transform:none}
-.btn.dark{background:var(--n);color:white}
-.btn.ghost{background:transparent;border:1px solid #ffffff66;color:white}
-.btn.outline{background:#fff;border:1px solid var(--line);color:var(--n)}
-.btn.outline:hover{border-color:var(--g);background:#fffdf4}
-.btn.red{background:var(--red);color:white}
-.btn.green{background:var(--green);color:white}
-.btn.sm{padding:7px 12px;font-size:13px}
+.btn.dark{background:var(--navy);color:#fff;box-shadow:none}
+.btn.ghost{background:rgba(255,255,255,.06);border:1.5px solid rgba(245,184,0,.55);color:#fff;box-shadow:none}
+.btn.ghost:hover{background:rgba(245,184,0,.15)}
+.btn.outline{background:#fff;border:1.5px solid var(--line);color:var(--navy);box-shadow:none}
+.btn.outline:hover{border-color:var(--gold);background:#fffbeb}
+.btn.red{background:var(--red);color:#fff;box-shadow:none}
+.btn.green{background:var(--green);color:#fff;box-shadow:none}
+.btn.sm{padding:7px 13px;font-size:13px;border-radius:10px}
 
-/* Hero */
-.hero{background:radial-gradient(circle at 15% 15%,#244477 0,transparent 38%),linear-gradient(120deg,#07142e,#10264d);color:white;padding:74px 0}
-.heroGrid{display:grid;grid-template-columns:1.2fr .8fr;gap:35px;align-items:center}
-.eyebrow{color:#dcb544;font-weight:700;font-size:14px}
-.hero h1{font-size:clamp(34px,5vw,56px);line-height:1.25;margin:10px 0 16px;font-weight:800}
-.hero h1 span{color:var(--gold)}
-.hero p{color:#d6dfed;font-size:17px;max-width:620px;margin:0 0 22px}
-.heroStats{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
-.heroStat{background:#ffffff12;border:1px solid #ffffff24;border-radius:12px;padding:10px 15px;font-size:13px;color:#edf2fc}
-.heroStat b{color:var(--gold);display:block;font-size:16px}
-.heroLogo{max-width:340px;width:100%;margin:auto;border-radius:24px;padding:20px;background:#ffffff12;border:1px solid #ffffff33;box-shadow:0 20px 50px rgba(0,0,0,.25)}
-.heroLogo img{width:100%;border-radius:15px;display:block;background:#fff}
-.heroLogo strong{display:block;text-align:center;color:var(--gold);padding-top:12px;font-size:15px}
+/* Hero — matching logo navy + gold curves */
+.hero{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 82% 20%,rgba(245,184,0,.16) 0%,transparent 34%),
+    radial-gradient(circle at 15% 80%,rgba(28,68,136,.42) 0%,transparent 42%),
+    linear-gradient(135deg,#041026 0%,#061838 50%,#0e2b5c 100%);
+  color:#fff;
+  padding:68px 0 74px;
+  border-bottom:4px solid var(--gold);
+}
+.heroGrid{display:grid;grid-template-columns:1.18fr .82fr;gap:38px;align-items:center}
+.heroPill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:99px;background:rgba(245,184,0,.14);border:1px solid rgba(245,184,0,.5);color:var(--gold-bright);font-weight:700;font-size:13px;margin-bottom:14px}
+.hero h1{font-size:clamp(34px,5.2vw,58px);line-height:1.18;margin:0 0 14px;font-weight:900}
+.hero h1 .goldName{background:var(--gold-grad);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{color:#dde6f5;font-size:17px;max-width:610px;margin:0 0 24px}
+.heroCtas{display:flex;gap:12px;flex-wrap:wrap}
+.heroBadges{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.heroBadge{display:flex;align-items:center;gap:9px;background:rgba(255,255,255,.07);border:1px solid rgba(245,184,0,.3);border-radius:14px;padding:9px 14px;font-size:13px;color:#edf2fc}
+.heroBadge .dotIcon{width:34px;height:34px;border-radius:50%;border:1.5px solid var(--gold);background:rgba(245,184,0,.12);display:grid;place-items:center;font-size:16px;flex:0 0 auto}
+.heroBadge b{color:var(--gold-bright);display:block;font-size:13.5px;line-height:1.25}
+
+/* Logo Card */
+.heroLogo{
+  max-width:360px;width:100%;margin:auto;text-align:center;
+  border-radius:28px;padding:14px;
+  background:linear-gradient(180deg,rgba(245,184,0,.22),rgba(255,255,255,.06));
+  border:2.5px solid var(--gold);
+  box-shadow:var(--shadow-lg),0 0 0 6px rgba(245,184,0,.1);
+}
+.heroLogo img{width:100%;border-radius:20px;display:block;background:#fff;aspect-ratio:1/1;object-fit:cover}
+.heroLogo .motto{padding:12px 6px 4px;display:flex;justify-content:center;gap:10px;align-items:center;color:var(--gold-bright);font-weight:800;font-size:15px}
+.heroLogo .subMotto{color:#e2e9f5;font-size:12.5px;font-weight:600}
 
 /* Sections */
-section{padding:68px 0}
-.head{text-align:center;margin-bottom:30px}
-.head h2{color:var(--n);font-size:32px;margin:4px 0;font-weight:800}
-.head p{color:var(--muted);margin:0}
+section{padding:70px 0}
+.head{text-align:center;margin-bottom:28px}
+.head .eyebrow{display:inline-block;color:var(--gold-dark);font-weight:800;font-size:13px;background:#fef6d8;border:1px solid #f2d97e;padding:3px 12px;border-radius:99px;margin-bottom:8px}
+.head h2{color:var(--navy);font-size:32px;margin:0 0 6px;font-weight:900}
+.head p{color:var(--muted);margin:0;font-size:15px}
 
-/* Services */
+/* Service Filter Tabs */
+.filterBar{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-bottom:28px}
+.filterBtn{border:1.5px solid var(--line);background:#fff;color:var(--navy);border-radius:99px;padding:9px 18px;font-weight:700;font-size:14px;cursor:pointer;transition:.2s}
+.filterBtn:hover{border-color:var(--gold);background:#fffdf2}
+.filterBtn.active{background:var(--navy);color:var(--gold-bright);border-color:var(--navy);box-shadow:0 6px 18px rgba(6,24,56,.18)}
+
+/* Service Categories */
+.serviceGroup{margin-bottom:34px}
+.serviceGroup:last-child{margin-bottom:0}
+.groupHeader{
+  display:flex;align-items:center;gap:12px;margin-bottom:16px;padding:10px 16px;
+  border-radius:14px;background:linear-gradient(90deg,rgba(245,184,0,.1),#061838);color:#fff;
+  border-right:5px solid var(--gold);
+}
+.groupHeader .gIcon{font-size:22px}
+.groupHeader h3{margin:0;font-size:19px;font-weight:800;color:var(--gold-bright)}
+.groupHeader span{margin-right:auto;font-size:12.5px;color:#dbe4f3;font-weight:600}
+
 .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.service{background:white;border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:8px;box-shadow:var(--shadow);transition:.22s}
-.service:hover{border-color:var(--g);transform:translateY(-3px)}
+.service{
+  background:var(--card);border:1.5px solid var(--line);border-radius:20px;padding:20px;
+  display:flex;flex-direction:column;gap:10px;box-shadow:var(--shadow);transition:.22s;
+  position:relative;overflow:hidden;
+}
+.service::before{content:"";position:absolute;top:0;right:0;left:0;height:4px;background:var(--navy);transition:.22s}
+.service:hover{border-color:var(--gold);transform:translateY(-4px)}
+.service:hover::before{background:var(--gold-grad)}
 .serviceTop{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.service i{font-style:normal;font-size:26px;width:48px;height:48px;border-radius:14px;background:#0817350d;display:grid;place-items:center}
-.serviceTag{font-size:11px;font-weight:700;padding:3px 9px;border-radius:99px;background:#fdf6df;color:#8a6200;border:1px solid #f0dc98}
-.service b{font-size:18px;color:var(--n)}
-.service p{color:var(--muted);font-size:14px;margin:0;flex:1}
-.serviceMeta{font-size:12px;color:#475569;padding-top:6px;border-top:1px dashed var(--line)}
-.serviceActions{display:flex;gap:8px;margin-top:6px}
-.serviceActions .btn{flex:1}
+/* Circular icon badge matching the logo */
+.service i{
+  font-style:normal;font-size:24px;width:54px;height:54px;border-radius:50%;
+  background:var(--navy);color:#fff;border:2.5px solid var(--gold);
+  display:grid;place-items:center;box-shadow:0 6px 14px rgba(6,24,56,.18);
+}
+.serviceTag{font-size:11px;font-weight:800;padding:4px 10px;border-radius:99px;background:#fef6d8;color:#7a5300;border:1px solid #f2d97e}
+.service b{font-size:17.5px;color:var(--navy);line-height:1.35}
+.service p{color:var(--muted);font-size:13.8px;margin:0;flex:1}
+.serviceFoot{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:10px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--navy-2);font-weight:700}
+.service .btn{width:100%}
+
+/* Highlighted Registrations Chips */
+.chipList{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.chip{font-size:11px;font-weight:700;padding:2px 8px;border-radius:8px;background:#eef2f9;color:var(--navy-2);border:1px solid #d9e2f0}
 
 /* Catalog */
-.catalog{background:white}
-.tools{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;margin-bottom:20px}
-.tools input,.tools select,input,textarea,select{border:1px solid var(--line);border-radius:10px;padding:11px;background:white;max-width:100%}
+.catalog{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.tools{display:flex;gap:10px;flex-wrap:wrap;justify-content:space-between;margin-bottom:22px}
+.tools input,.tools select,input,textarea,select{border:1.5px solid var(--line);border-radius:11px;padding:11px 13px;background:#fff;max-width:100%;transition:.15s}
+.tools input:focus,.tools select:focus,input:focus,textarea:focus,select:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(245,184,0,.18)}
 .tools input{flex:1;min-width:220px}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.product{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:white;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:.2s}
-.product:hover{border-color:var(--g);transform:translateY(-2px)}
+.product{border:1.5px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;display:flex;flex-direction:column;box-shadow:var(--shadow);transition:.2s}
+.product:hover{border-color:var(--gold);transform:translateY(-3px)}
 .product img{width:100%;height:170px;object-fit:cover;background:#edf0f5}
-.product .ph{height:170px;display:grid;place-items:center;background:#edf0f5;font-size:44px}
+.product .ph{height:170px;display:grid;place-items:center;background:linear-gradient(135deg,#f1f4fa,#e4eaf5);font-size:44px}
 .product .body{padding:14px;display:flex;flex-direction:column;gap:5px;flex:1}
-.product .catBadge{font-size:11px;color:var(--n2);font-weight:700}
-.product h3{margin:0;font-size:16px;color:var(--n)}
+.product .catBadge{font-size:11px;color:var(--navy);font-weight:800;background:#eef2f9;align-self:flex-start;padding:2px 8px;border-radius:8px}
+.product h3{margin:2px 0 0;font-size:16px;color:var(--navy)}
 .product .desc{font-size:12.5px;color:var(--muted);margin:0}
-.price{color:#946900;font-weight:800;margin:4px 0;font-size:15px}
+.price{color:#9a6700;font-weight:900;margin:4px 0;font-size:15.5px}
 .product .add{margin-top:auto}
-.empty{grid-column:1/-1;text-align:center;color:var(--muted);border:1px dashed #cbd2df;border-radius:14px;padding:28px;background:#fafbfd}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);border:1.5px dashed #cbd5e1;border-radius:16px;padding:30px;background:#f8fafd}
 
-/* Offer */
-.offer{background:linear-gradient(110deg,#091a3a,#183461);color:white}
-.offerBox{border:1px solid #e6b52e77;border-radius:20px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:#ffffff08}
-.offerBox h2{color:var(--gold);margin:0 0 6px}
-.offerBox p{margin:0;color:#d7dfed;font-size:16px}
+/* Offer Banner */
+.offer{background:linear-gradient(120deg,#041026,#061838 55%,#123266);color:#fff;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
+.offerBox{border:1.5px solid rgba(245,184,0,.55);border-radius:22px;padding:30px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:rgba(255,255,255,.05)}
+.offerBox h2{color:var(--gold-bright);margin:0 0 6px;font-size:28px}
+.offerBox p{margin:0;color:#e0e8f6;font-size:16px}
 
 /* Order & Contact */
-.order{display:grid;grid-template-columns:.85fr 1.15fr;gap:22px}
-.contact{background:var(--n);color:white;padding:25px;border-radius:18px;box-shadow:var(--shadow)}
-.contact h3{color:var(--gold);margin-top:0}
-.contact div{padding:10px 0;border-bottom:1px solid #ffffff22}
-.contact div:last-child{border:0;padding-top:16px}
-form{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;display:grid;gap:12px;box-shadow:var(--shadow)}
-label{font-size:13px;font-weight:700;color:var(--n);display:block;margin-bottom:4px}
+.order{display:grid;grid-template-columns:.88fr 1.12fr;gap:24px;align-items:stretch}
+.contact{background:linear-gradient(160deg,#061838,#0f2d61);color:#fff;padding:26px;border-radius:20px;box-shadow:var(--shadow);border:2px solid rgba(245,184,0,.4)}
+.contact h3{color:var(--gold-bright);margin:0 0 12px;font-size:22px}
+.contactRow{display:flex;align-items:center;gap:12px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,.14)}
+.contactRow:last-child{border:0;padding-top:18px}
+.cIcon{width:38px;height:38px;border-radius:50%;background:var(--gold-grad);color:var(--navy);display:grid;place-items:center;font-size:17px;flex:0 0 auto;font-weight:900}
+.contactRow small{display:block;color:#c7d4ea;font-size:12px}
+.contactRow a,.contactRow span{color:#fff;font-weight:700}
+
+form{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:24px;display:grid;gap:13px;box-shadow:var(--shadow)}
+label{font-size:13px;font-weight:800;color:var(--navy);display:block;margin-bottom:4px}
 textarea{min-height:105px;resize:vertical;width:100%}
 form input,form select{width:100%}
-.map{width:100%;height:300px;border:0;border-radius:16px;margin-top:25px;box-shadow:var(--shadow)}
+.map{width:100%;height:310px;border:2px solid var(--line);border-radius:18px;margin-top:26px;box-shadow:var(--shadow)}
 
 /* Footer */
-footer{background:#061128;color:#cbd5e6;text-align:center;padding:32px 0}
-footer b{color:var(--gold);font-size:17px}
+footer{background:#041026;color:#d6e0f0;text-align:center;padding:34px 0;border-top:3px solid var(--gold)}
+footer .fBrand{display:inline-flex;align-items:center;gap:10px;margin-bottom:8px}
+footer .fBrand img{width:40px;height:40px;border-radius:50%;border:2px solid var(--gold);object-fit:cover;background:#fff}
+footer b{color:var(--gold-bright);font-size:18px}
+footer .fSlogan{color:#f5d36d;font-weight:700;font-size:14px;margin:4px 0 10px}
 
 /* Floating buttons */
-.adminFab{position:fixed;left:15px;bottom:15px;z-index:30;background:#122b56;color:white;border:1px solid #ffffff55;border-radius:30px;padding:10px 15px;cursor:pointer;box-shadow:0 6px 20px #06112844}
-.cartFab{position:fixed;right:15px;bottom:15px;z-index:30;background:var(--g);color:#1b202a;border:0;border-radius:30px;padding:11px 17px;font-weight:800;cursor:pointer;box-shadow:0 6px 20px #06112844;display:flex;align-items:center;gap:8px}
-.cartBadge{background:var(--n);color:white;border-radius:99px;padding:1px 8px;font-size:12px}
+.adminFab{position:fixed;left:16px;bottom:16px;z-index:30;background:var(--navy);color:#fff;border:1.5px solid var(--gold);border-radius:99px;padding:10px 16px;cursor:pointer;box-shadow:0 8px 22px rgba(4,16,38,.4);font-weight:700}
+.cartFab{position:fixed;right:16px;bottom:16px;z-index:30;background:var(--gold-grad);color:var(--navy);border:0;border-radius:99px;padding:11px 18px;font-weight:900;cursor:pointer;box-shadow:0 8px 22px rgba(4,16,38,.35);display:flex;align-items:center;gap:8px}
+.cartBadge{background:var(--navy);color:var(--gold-bright);border-radius:99px;padding:1px 8px;font-size:12px}
 
 /* Modals */
-.modal{position:fixed;inset:0;background:#061128bb;display:none;align-items:center;justify-content:center;padding:15px;z-index:50}
+.modal{position:fixed;inset:0;background:rgba(4,16,38,.78);backdrop-filter:blur(4px);display:none;align-items:center;justify-content:center;padding:15px;z-index:50}
 .modal.show{display:flex}
-.panel{background:white;border-radius:18px;padding:22px;width:min(780px,100%);max-height:90vh;overflow:auto;box-shadow:0 20px 60px rgba(0,0,0,.3)}
-.panel h2{margin-top:0;color:var(--n)}
+.panel{background:#fff;border-radius:20px;padding:22px;width:min(780px,100%);max-height:90vh;overflow:auto;box-shadow:0 24px 64px rgba(0,0,0,.35);border-top:4px solid var(--gold)}
+.panel h2{margin-top:0;color:var(--navy)}
 .row{display:flex;gap:10px;flex-wrap:wrap}
 .row>*{flex:1;min-width:160px}
 .tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:15px}
-.tabs button{border:1px solid var(--line);background:#f5f6f9;border-radius:9px;padding:8px 14px;cursor:pointer;font-weight:700}
-.tabs button.active{background:var(--n);color:white;border-color:var(--n)}
+.tabs button{border:1.5px solid var(--line);background:#f5f7fb;border-radius:10px;padding:8px 14px;cursor:pointer;font-weight:700;color:var(--navy)}
+.tabs button.active{background:var(--navy);color:var(--gold-bright);border-color:var(--navy)}
 .adminList{display:grid;gap:10px}
-.adminItem{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;background:#fafbfd}
+.adminItem{border:1.5px solid var(--line);border-radius:12px;padding:12px;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;background:#fafbfd}
 .hint{font-size:12px;color:var(--muted)}
-.status{padding:3px 9px;border-radius:20px;background:#edf1f7;font-size:12px;font-weight:700;display:inline-block;margin-top:4px}
-.toast{position:fixed;top:90px;left:50%;transform:translateX(-50%);background:#081735;color:white;padding:10px 20px;border-radius:12px;font-size:14px;z-index:100;box-shadow:0 8px 25px #00000033;opacity:0;pointer-events:none;transition:opacity .25s;font-weight:600}
+.status{padding:3px 9px;border-radius:20px;background:#edf1f7;font-size:12px;font-weight:800;display:inline-block;margin-top:4px;color:var(--navy)}
+.toast{position:fixed;top:92px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;border:1.5px solid var(--gold);padding:10px 22px;border-radius:12px;font-size:14px;z-index:100;box-shadow:0 10px 28px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:opacity .25s;font-weight:700}
 .toast.show{opacity:1}
 .cartQty{display:flex;align-items:center;gap:6px}
 .cartQty button{border:1px solid var(--line);background:#f5f6f9;border-radius:7px;width:28px;height:28px;cursor:pointer;font-weight:bold}
-.cartTotal{background:#fdf6df;border:1px solid #f0dc98;border-radius:12px;padding:10px 14px;font-weight:800;color:#7a5600;margin-top:10px;display:flex;justify-content:space-between;align-items:center}
+.cartTotal{background:#fef6d8;border:1.5px solid #f0d77d;border-radius:12px;padding:10px 14px;font-weight:800;color:#7a5300;margin-top:10px;display:flex;justify-content:space-between;align-items:center}
 
-@media(max-width:850px){
+@media(max-width:900px){
   .links{display:none}
   .heroGrid,.order{grid-template-columns:1fr}
   .services{grid-template-columns:repeat(2,1fr)}
   .grid{grid-template-columns:repeat(2,1fr)}
-  .heroLogo{max-width:250px}
+  .heroLogo{max-width:270px}
   .offerBox{align-items:flex-start;flex-direction:column}
+  .groupHeader span{display:none}
 }
-@media(max-width:520px){
+@media(max-width:540px){
   section{padding:52px 0}
   .services{grid-template-columns:1fr}
   .grid{grid-template-columns:1fr 1fr}
   .product img,.product .ph{height:125px}
-  .brand img{width:44px;height:44px}
-  .hero{padding:52px 0}
+  .brand img{width:46px;height:46px}
+  .hero{padding:48px 0 56px}
 }
 </style>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
@@ -178,14 +249,17 @@ footer b{color:var(--gold);font-size:17px}
 <div id="toast" class="toast"></div>
 
 <div class="top"><div class="wrap">
-  <span>📍 سوق أهراس — بجانب مسجد الأمان</span>
+  <span>📍 وسط المدينة، بالقرب من مسجد الأمان — <b>سوق أهراس</b></span>
   <span id="topHours">🕗 يومياً من 08:00 إلى 21:00</span>
 </div></div>
 
 <header><div class="wrap nav">
   <a class="brand" href="#home">
-    <img src="logo.webp" alt="شعار مكتبة الأمان">
-    <span>مكتبة الأمان<small>للطباعة والخدمات</small></span>
+    <img src="IMG_4832.jpeg" alt="شعار مكتبة الأمان" onerror="this.onerror=null;this.src='logo.webp';">
+    <div class="brandText">
+      <span>مكتبة الأمان</span>
+      <small>كل ما تحتاجه للدراسة والعمل في مكان واحد</small>
+    </div>
   </a>
   <nav class="links">
     <a href="#home">الرئيسية</a>
@@ -203,112 +277,143 @@ footer b{color:var(--gold);font-size:17px}
 <main>
 <section class="hero" id="home"><div class="wrap heroGrid">
   <div>
-    <div class="eyebrow">كل ما تحتاجه للدراسة والعمل في مكان واحد</div>
-    <h1>مرحباً بكم في <span>مكتبة الأمان</span></h1>
-    <p>خدمات الطباعة الاحترافية، الإعلام الآلي، التسجيلات الإلكترونية والتصميم، مع تشكيلة من الأدوات المدرسية والمكتبية. سرعة في الإنجاز وجودة تليق بكم.</p>
-    <div class="row" style="max-width:440px">
-      <a class="btn" href="#services">تصفح خدماتنا</a>
-      <a class="btn ghost" href="#products">استعرض المنتجات</a>
+    <div class="heroPill">✨ جودة • ثقة • أمان</div>
+    <h1>مرحباً بكم في <span class="goldName">مكتبة الأمان</span></h1>
+    <p>كل ما تحتاجه للدراسة والعمل في مكان واحد: طباعة احترافية، بحوث ومذكرات، جميع أنواع التسجيلات، خدمات الإعلام الآلي والألعاب، والأدوات المدرسية والمكتبية.</p>
+    <div class="heroCtas">
+      <a class="btn" href="#services">استعرض خدماتنا</a>
+      <a class="btn ghost" href="#products">تصفح المنتجات</a>
+      <a class="btn ghost" href="#contact">أرسل طلبك</a>
     </div>
-    <div class="heroStats">
-      <div class="heroStat"><b>طباعة فورية</b>جميع المقاسات وأنواع الورق</div>
-      <div class="heroStat"><b>إعلام آلي وألعاب</b>صيانة، Office، وألعاب PS</div>
-      <div class="heroStat"><b>طلب سهل</b>حفظ في الموقع + WhatsApp</div>
+    <div class="heroBadges">
+      <div class="heroBadge"><span class="dotIcon">🖨️</span><div><b>طباعة جميع أنواع الورق</b>عادي، مقوّى، فوتو، شفاف</div></div>
+      <div class="heroBadge"><span class="dotIcon">📝</span><div><b>جميع أنواع التسجيلات</b>LPA • عدل 3 • تكوين • NIF</div></div>
+      <div class="heroBadge"><span class="dotIcon">🎓</span><div><b>بحوث ومذكرات جامعية</b>إعداد، تنسيق وتجليد</div></div>
     </div>
   </div>
   <div class="heroLogo">
-    <img src="logo.webp" alt="شعار مكتبة الأمان">
-    <strong>جودة • ثقة • أمان</strong>
+    <img src="IMG_4832.jpeg" alt="شعار مكتبة الأمان" onerror="this.onerror=null;this.src='logo.webp';">
+    <div class="motto">جودة • ثقة • أمان</div>
+    <div class="subMotto">خدمتكم هي هدفنا</div>
   </div>
 </div></section>
 
-<!-- خدمات مطورة مع أزرار طلب سريع -->
+<!-- قسم الخدمات المنظم إلى 3 فئات مع أزرار تصفية -->
 <section id="services"><div class="wrap">
   <div class="head">
     <div class="eyebrow">ماذا نقدم؟</div>
-    <h2>خدماتنا</h2>
-    <p>اختر الخدمة واضغط «اطلب الخدمة» لتجهيز طلبك مباشرةً.</p>
+    <h2>خدمات مكتبة الأمان</h2>
+    <p>مقسمة بوضوح لسهولة التصفح — اختر الفئة أو اضغط «اطلب الخدمة» لتجهيز طلبك مباشرةً.</p>
   </div>
-  <div class="services">
-    <article class="service">
-      <div class="serviceTop"><i>🖨️</i><span class="serviceTag">الأكثر طلباً</span></div>
-      <b>الطباعة على جميع أنواع الورق</b>
-      <p>طباعة المستندات والملفات بالأبيض والأسود والألوان على ورق عادي، مقوّى، فوتو (Photo) والورق الشفاف.</p>
-      <div class="serviceMeta">تسليم سريع • دقة عالية</div>
-      <div class="serviceActions">
-        <button class="btn sm" type="button" onclick="quickOrder('طلب طباعة','أريد طباعة ملفات / مستندات (عدد الصفحات / نوع الورق): ')">اطلب الخدمة</button>
-      </div>
-    </article>
 
-    <article class="service">
-      <div class="serviceTop"><i>🌐</i><span class="serviceTag">خدمات إلكترونية</span></div>
-      <b>التسجيلات والمواقع الإلكترونية</b>
-      <p>المساعدة في التسجيلات الجامعية والمهنية، استخراج الوثائق، حجز المواعيد وملء الاستمارات بدقة.</p>
-      <div class="serviceMeta">متابعة كاملة للملف</div>
-      <div class="serviceActions">
-        <button class="btn sm" type="button" onclick="quickOrder('طلب خدمة','أريد مساعدة في تسجيل إلكتروني / استخراج وثيقة: ')">اطلب الخدمة</button>
-      </div>
-    </article>
+  <div class="filterBar" id="serviceFilters">
+    <button class="filterBtn active" data-filter="all" type="button">الكل (8)</button>
+    <button class="filterBtn" data-filter="print" type="button">الطباعة والدراسة</button>
+    <button class="filterBtn" data-filter="tech" type="button">الإعلام الآلي والألعاب</button>
+    <button class="filterBtn" data-filter="design" type="button">التصميم والخدمات الإلكترونية</button>
+  </div>
 
-    <article class="service">
-      <div class="serviceTop"><i>🎮</i><span class="serviceTag">PS3 / PS4</span></div>
-      <b>تحميل ألعاب الكونسول</b>
-      <p>تحميل وتثبيت أحدث ألعاب أجهزة الكونسول (PS3 / PS4) حسب الطلب مع خيارات متنوعة وسريعة.</p>
-      <div class="serviceMeta">أسعار تنافسية حسب حجم اللعبة</div>
-      <div class="serviceActions">
-        <button class="btn sm" type="button" onclick="quickOrder('طلب خدمة','أريد تحميل ألعاب كونسول (نوع الجهاز / الألعاب المطلوبة): ')">اطلب الخدمة</button>
-      </div>
-    </article>
+  <!-- الفئة 1: الطباعة والدراسة -->
+  <div class="serviceGroup" data-group="print">
+    <div class="groupHeader">
+      <span class="gIcon">🖨️</span>
+      <h3>1. خدمات الطباعة والدراسة</h3>
+      <span>جودة عالية وتسليم سريع</span>
+    </div>
+    <div class="services">
+      <article class="service">
+        <div class="serviceTop"><i>🖨️</i><span class="serviceTag">الأكثر طلباً</span></div>
+        <b>الطباعة على جميع أنواع الورق</b>
+        <p>طباعة المستندات والملفات بالأبيض والأسود والألوان على ورق عادي، مقوّى، فوتو (Photo)، والورق الشفاف.</p>
+        <div class="serviceFoot"><span>السعر: حسب نوع الورق والكمية</span><span>تسليم فوري</span></div>
+        <button class="btn sm" type="button" onclick="quickOrder('طلب طباعة','أريد طباعة ملفات (نوع الورق / عدد الصفحات / ملون أو أبيض وأسود): ')">اطلب الخدمة</button>
+      </article>
 
-    <article class="service">
-      <div class="serviceTop"><i>💻</i><span class="serviceTag">برامج</span></div>
-      <b>برامج Office وتنصيبها</b>
-      <p>تحميل وتثبيت برامج Microsoft Office (Word, Excel, PowerPoint) وتفعيلها مع البرامج الأساسية للدراسة.</p>
-      <div class="serviceMeta">جاهز للعمل فوراً</div>
-      <div class="serviceActions">
-        <button class="btn sm" type="button" onclick="quickOrder('طلب خدمة','أريد تثبيت برامج Office / برامج حاسوب: ')">اطلب الخدمة</button>
-      </div>
-    </article>
+      <article class="service">
+        <div class="serviceTop"><i>🎓</i><span class="serviceTag">للطلبة</span></div>
+        <b>البحوث والمذكرات الجامعية</b>
+        <p>كتابة، معالجة وتنسيق احترافي للبحوث الجامعية والمدرسية ومذكرات التخرج مع الطباعة والتجليد.</p>
+        <div class="serviceFoot"><span>السعر: حسب الطلب</span><span>Word / PDF</span></div>
+        <button class="btn sm" type="button" onclick="quickOrder('طلب طباعة','أريد إعداد / طباعة وتنسيق بحث أو مذكرة: ')">اطلب الخدمة</button>
+      </article>
 
-    <article class="service">
-      <div class="serviceTop"><i>⚙️</i><span class="serviceTag">صيانة برمجية</span></div>
-      <b>فورمات الحواسيب وتجهيز USB</b>
-      <p>تثبيت أنظمة Windows، تعريفات الجهاز، فلاش وتجهيز وحدات التخزين USB وتحسين أداء الحاسوب.</p>
-      <div class="serviceMeta">Windows 7 / 8 / 10 / 11</div>
-      <div class="serviceActions">
-        <button class="btn sm" type="button" onclick="quickOrder('طلب خدمة','أريد فورمات حاسوب / تجهيز USB: ')">اطلب الخدمة</button>
-      </div>
-    </article>
-
-    <article class="service">
-      <div class="serviceTop"><i>🎨</i><span class="serviceTag">تصميم احترافي</span></div>
-      <b>التصميم والإشهار</b>
-      <p>تصميم بطاقات الأعمال، الملصقات الإعلانية، الشهادات، الدعوات والمطويات المدرسية والتجارية.</p>
-      <div class="serviceMeta">تصميم + إمكانية الطباعة</div>
-      <div class="serviceActions">
-        <button class="btn sm" type="button" onclick="quickOrder('طلب خدمة','أريد تصميم إعلان / بطاقة / شهادة: ')">اطلب الخدمة</button>
-      </div>
-    </article>
-
-    <article class="service">
-      <div class="serviceTop"><i>📚</i><span class="serviceTag">للطلبة</span></div>
-      <b>البحوث والمذكرات</b>
-      <p>كتابة، تنسيق، تصحيح شكلي وإخراج احترافي للبحوث الجامعية والمدرسية ومذكرات التخرج مع الطباعة والتجليد.</p>
-      <div class="serviceMeta">تنسيق Word / PDF احترافي</div>
-      <div class="serviceActions">
-        <button class="btn sm" type="button" onclick="quickOrder('طلب طباعة','أريد إعداد / تنسيق بحث أو مذكرة: ')">اطلب الخدمة</button>
-      </div>
-    </article>
-
-    <article class="service">
-      <div class="serviceTop"><i>✏️</i><span class="serviceTag">مبيعات</span></div>
-      <b>الأدوات المدرسية والمكتبية</b>
-      <p>توفير مختلف الأدوات المدرسية، الكراريس، الأقلام والمستلزمات المكتبية بجودة ممتازة وأسعار مناسبة.</p>
-      <div class="serviceMeta">تصفحها في قسم المنتجات بالأسفل</div>
-      <div class="serviceActions">
+      <article class="service">
+        <div class="serviceTop"><i>✏️</i><span class="serviceTag">مبيعات</span></div>
+        <b>الأدوات المدرسية والمكتبية</b>
+        <p>تشكيلة متكاملة من الكراريس، الأقلام ومستلزمات الدراسة والعمل المكتبي بجودة ممتازة وأسعار مناسبة.</p>
+        <div class="serviceFoot"><span>متوفرة في قسم المنتجات</span><span>تحديث مستمر</span></div>
         <a class="btn sm outline" href="#products">تصفح المنتجات</a>
-      </div>
-    </article>
+      </article>
+    </div>
+  </div>
+
+  <!-- الفئة 2: الإعلام الآلي والألعاب -->
+  <div class="serviceGroup" data-group="tech">
+    <div class="groupHeader">
+      <span class="gIcon">💻</span>
+      <h3>2. الإعلام الآلي والألعاب</h3>
+      <span>حلول تقنية وصيانة برمجية</span>
+    </div>
+    <div class="services">
+      <article class="service">
+        <div class="serviceTop"><i>⚙️</i><span class="serviceTag">صيانة برمجية</span></div>
+        <b>فورمات الحواسيب وتجهيز USB</b>
+        <p>تثبيت أنظمة Windows (7 / 8 / 10 / 11)، التعريفات الأساسية، وتجهيز وحدات التخزين USB وتحسين الأداء.</p>
+        <div class="serviceFoot"><span>السعر: حسب الطلب</span><span>إنجاز مضمون</span></div>
+        <button class="btn sm" type="button" onclick="quickOrder('طلب خدمة','أريد فورمات حاسوب / تجهيز USB: ')">اطلب الخدمة</button>
+      </article>
+
+      <article class="service">
+        <div class="serviceTop"><i>💻</i><span class="serviceTag">برامج</span></div>
+        <b>برامج Office وتنصيبها</b>
+        <p>تحميل وتثبيت وتفعيل برامج Microsoft Office (Word, Excel, PowerPoint) والبرامج الأساسية للدراسة والعمل.</p>
+        <div class="serviceFoot"><span>السعر: حسب الطلب</span><span>جاهز للعمل</span></div>
+        <button class="btn sm" type="button" onclick="quickOrder('طلب خدمة','أريد تثبيت برامج Office / برامج حاسوب: ')">اطلب الخدمة</button>
+      </article>
+
+      <article class="service">
+        <div class="serviceTop"><i>🎮</i><span class="serviceTag">PS3 / PS4</span></div>
+        <b>تحميل ألعاب الكونسول</b>
+        <p>تحميل وتثبيت ألعاب أجهزة الكونسول (PS3 / PS4) حسب الطلب مع تشكيلة واسعة من الألعاب المطلوبة.</p>
+        <div class="serviceFoot"><span>السعر: حسب حجم اللعبة</span><span>PS3 & PS4</span></div>
+        <button class="btn sm" type="button" onclick="quickOrder('طلب خدمة','أريد تحميل ألعاب كونسول (نوع الجهاز / أسماء الألعاب): ')">اطلب الخدمة</button>
+      </article>
+    </div>
+  </div>
+
+  <!-- الفئة 3: التصميم والخدمات الإلكترونية -->
+  <div class="serviceGroup" data-group="design">
+    <div class="groupHeader">
+      <span class="gIcon">🎨</span>
+      <h3>3. التصميم والخدمات الإلكترونية</h3>
+      <span>إنجاز دقيق ومتابعة كاملة للملفات</span>
+    </div>
+    <div class="services" style="grid-template-columns:repeat(2,1fr)">
+      <article class="service">
+        <div class="serviceTop"><i>🎨</i><span class="serviceTag">تصميم احترافي</span></div>
+        <b>التصميم والإشهار</b>
+        <p>تصميم بطاقات الأعمال، الملصقات الإعلانية، الشهادات، الدعوات، المطويات المدرسية والإعلانات التجارية مع إمكانية الطباعة.</p>
+        <div class="serviceFoot"><span>السعر: حسب نوع التصميم</span><span>تصميم + طباعة</span></div>
+        <button class="btn sm" type="button" onclick="quickOrder('طلب خدمة','أريد تصميم إعلان / بطاقة / شهادة / مطوية: ')">اطلب الخدمة</button>
+      </article>
+
+      <article class="service">
+        <div class="serviceTop"><i>📝</i><span class="serviceTag">خدمات إلكترونية</span></div>
+        <b>جميع أنواع التسجيلات والمواقع الإلكترونية</b>
+        <p>حجز المواعيد، ملء الاستمارات، استخراج الوثائق، ودفع الحقوق إلكترونياً بدقة وسرية تامة.</p>
+        <div class="chipList">
+          <span class="chip">LPA</span>
+          <span class="chip">عدل 3</span>
+          <span class="chip">التكوين المهني</span>
+          <span class="chip">فروض المراسلة</span>
+          <span class="chip">طلب العمل</span>
+          <span class="chip">NIF</span>
+          <span class="chip">نماذج الاختبارات</span>
+        </div>
+        <div class="serviceFoot"><span>السعر: حسب الخدمة</span><span>متابعة كاملة</span></div>
+        <button class="btn sm" type="button" onclick="quickOrder('طلب خدمة','أريد مساعدة في تسجيل إلكتروني (اذكر نوع التسجيل): ')">اطلب الخدمة</button>
+      </article>
+    </div>
   </div>
 </div></section>
 
@@ -317,7 +422,7 @@ footer b{color:var(--gold);font-size:17px}
   <div class="head">
     <div class="eyebrow">تسوق بسهولة</div>
     <h2>أحدث المنتجات والخدمات</h2>
-    <p>ابحث في المنتجات وأضف ما تريد إلى سلة الطلبات.</p>
+    <p>ابحث في المنتجات المعروضة وأضف ما تريد إلى سلة الطلبات.</p>
   </div>
   <div class="tools">
     <input id="search" type="search" placeholder="ابحث عن منتج أو خدمة...">
@@ -345,19 +450,21 @@ footer b{color:var(--gold);font-size:17px}
 <!-- تواصل معنا والطلبات -->
 <section id="contact"><div class="wrap">
   <div class="head">
-    <div class="eyebrow">نحن في خدمتك</div>
+    <div class="eyebrow">خدمتكم هي هدفنا</div>
     <h2>تواصل معنا أو أرسل طلبك</h2>
     <p>يُحفظ طلبك تلقائياً في نظام المكتبة ويُفتح عبر WhatsApp للمتابعة الفورية.</p>
   </div>
   <div class="order">
     <aside class="contact">
       <h3>معلومات المكتبة</h3>
-      <div>📞 الهاتف: <a id="infoPhone" href="tel:+213658097352" dir="ltr">06 58 09 73 52</a></div>
-      <div>🟢 WhatsApp: <a id="infoWa" href="https://wa.me/213658097352" target="_blank" rel="noopener" dir="ltr">+213 658 09 73 52</a></div>
-      <div>✉️ البريد: <a href="mailto:LIBRERYAMANE@GMAIL.COM">LIBRERYAMANE@GMAIL.COM</a></div>
-      <div>📍 العنوان: سوق أهراس، بجانب مسجد الأمان</div>
-      <div id="infoHours">🕗 أوقات العمل: يومياً من 08:00 إلى 21:00</div>
-      <div><a class="btn" href="https://www.google.com/maps/search/?api=1&query=مكتبة+الأمان+سوق+أهراس+مسجد+الأمان" target="_blank" rel="noopener">افتح Google Maps</a></div>
+      <div class="contactRow"><span class="cIcon">📞</span><div><small>للاستفسار والاتصال</small><a id="infoPhone" href="tel:+213658097352" dir="ltr">06.58.09.73.52</a></div></div>
+      <div class="contactRow"><span class="cIcon">💬</span><div><small>WhatsApp</small><a id="infoWa" href="https://wa.me/213658097352" target="_blank" rel="noopener" dir="ltr">+213 658 09 73 52</a></div></div>
+      <div class="contactRow"><span class="cIcon">✉️</span><div><small>البريد الإلكتروني</small><a href="mailto:libreryamane@gmail.com">libreryamane@gmail.com</a></div></div>
+      <div class="contactRow"><span class="cIcon">📍</span><div><small>العنوان</small><span>وسط المدينة، بالقرب من مسجد الأمان — سوق أهراس</span></div></div>
+      <div class="contactRow"><span class="cIcon">🕗</span><div><small>أوقات العمل</small><span id="infoHours">يومياً من 08:00 إلى 21:00</span></div></div>
+      <div class="contactRow">
+        <a class="btn" style="width:100%" href="https://www.google.com/maps/search/?api=1&query=مكتبة+الأمان+سوق+أهراس+مسجد+الأمان" target="_blank" rel="noopener">افتح الموقع على Google Maps</a>
+      </div>
     </aside>
     <form id="requestForm">
       <div><label for="custName">الاسم</label><input id="custName" required placeholder="اسمك الكامل"></div>
@@ -372,8 +479,11 @@ footer b{color:var(--gold);font-size:17px}
 </main>
 
 <footer><div class="wrap">
-  <b>مكتبة الأمان للطباعة والخدمات</b>
-  <div>كل ما تحتاجه للدراسة والعمل في مكان واحد</div>
+  <div class="fBrand">
+    <img src="IMG_4832.jpeg" alt="شعار مكتبة الأمان" onerror="this.onerror=null;this.src='logo.webp';">
+    <b>مكتبة الأمان للطباعة والخدمات</b>
+  </div>
+  <div class="fSlogan">كل ما تحتاجه للدراسة والعمل في مكان واحد • خدمتكم هي هدفنا</div>
   <small>© <span id="year"></span> مكتبة الأمان — جميع الحقوق محفوظة</small>
 </div></footer>
 
@@ -513,6 +623,18 @@ function cleanWhatsApp(raw){
   return d;
 }
 
+// ---------- Service Category Filter ----------
+document.querySelectorAll(".filterBtn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".filterBtn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    const target = btn.dataset.filter;
+    document.querySelectorAll(".serviceGroup").forEach(group => {
+      group.style.display = (target === "all" || group.dataset.group === target) ? "" : "none";
+    });
+  });
+});
+
 // ---------- Quick Service Order ----------
 window.quickOrder = function(type, prefix){
   $("reqType").value = type;
@@ -534,7 +656,7 @@ async function loadSiteSettings(){
   }
   if(map.hours){
     $("topHours").textContent = "🕗 " + map.hours;
-    $("infoHours").textContent = "🕗 أوقات العمل: " + map.hours;
+    $("infoHours").textContent = map.hours;
   }
   if(map.whatsapp){
     const cleaned = cleanWhatsApp(map.whatsapp);
